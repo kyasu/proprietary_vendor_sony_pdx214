@@ -651,6 +651,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/pdx214/proprietary/vendor/etc/sensors/config/lahaina_lsm6dso_0_somc_product.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/lahaina_lsm6dso_0_somc_product.json \
     vendor/sony/pdx214/proprietary/vendor/etc/sensors/config/lahaina_somc_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/lahaina_somc_default_sensors.json \
     vendor/sony/pdx214/proprietary/vendor/etc/sensors/config/sns_device_orient_somc_platform.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_device_orient_somc_platform.json \
+    vendor/sony/pdx214/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/sony/pdx214/proprietary/vendor/etc/wifi/bdwlan.e47:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bdwlan.e47 \
     vendor/sony/pdx214/proprietary/vendor/etc/wifi/bdwlan.e48:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bdwlan.e48 \
     vendor/sony/pdx214/proprietary/vendor/etc/wifi/bdwlan.elf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bdwlan.elf \
